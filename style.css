@@ -1,0 +1,103 @@
+:root {
+    --shapka: #0F170F;
+    --outline: #53634E;
+    --text: #F0F0DE;
+    --primary: #a9d292;
+    --about-bg: #1E1E1E;
+    --muted: #B9B9A8;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--shapka);
+    border-bottom: 3px solid var(--outline);
+    height: 86px;
+    padding: 0 50px;
+}
+
+li {
+    list-style-type: none;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+    font-size: 20px;
+}
+
+.logo {
+    font-family: 'Homemade Apple', cursive;
+    font-size: 30px;
+    font-weight: 300;
+    color: var(--text);
+}
+
+.link-active {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.osnova {
+    position: relative;
+    height: 520px;
+    background-image: url('194851121371526924.jpg');
+    background-size: cover;
+    background-position: center 25%;
+    display: flex;
+    align-items: flex-start;
+    padding: 50px 35px;
+}
+
+.hero-title-img {
+    display: block;
+    width: 60%;
+    height: auto;
+    object-fit: contain;
+}
+
+.about {
+    background: var(--about-bg);
+    padding: 40px 50px 20px;
+}
+
+.about-grid {
+    display: flex;
+    gap: 40px;
+    border-bottom: 1px solid var(--outline);
+    padding-bottom: 30px;
+    margin-bottom: 15px;
+}
+
+.about-col {
+    flex: 1;
+}
+
+.about-col h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 12px;
+    color: var(--text);
+}
+
+.about-col p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    color: var(--text);
+}
